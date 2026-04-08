@@ -1,2 +1,2 @@
-# HSE-Parasocial
-
+# PersonaScroller
+School project for HSE598

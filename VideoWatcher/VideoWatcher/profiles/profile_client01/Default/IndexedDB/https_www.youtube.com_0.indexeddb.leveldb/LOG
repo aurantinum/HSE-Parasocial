@@ -1,5 +1,0 @@
-2026/02/26-14:24:34.958 5a94 Creating DB C:\Users\magui\source\repos\VideoWatcher\VideoWatcher\profiles\profile_client01\Default\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb since it was missing.
-2026/02/26-14:24:34.973 5a94 Reusing MANIFEST C:\Users\magui\source\repos\VideoWatcher\VideoWatcher\profiles\profile_client01\Default\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/02/26-14:33:17.016 2840 Level-0 table #5: started
-2026/02/26-14:33:17.036 2840 Level-0 table #5: 1203593 bytes OK
-2026/02/26-14:33:17.039 2840 Delete type=0 #3
